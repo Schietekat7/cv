@@ -1,0 +1,210 @@
+
+  @page { size: A4; margin: 12mm 13mm 10mm; }
+
+  html[data-theme] {
+    --bg: #ffffff;
+    --bg-alt: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #f6f5f0;
+    --text: #101214;
+    --text-soft: #23262b;
+    --muted: #4a4f57;
+    --line: #cfcabd;
+    --line-soft: #e0dbcd;
+    --accent: #101214;
+    --accent-soft: transparent;
+    --accent-text: #3d434b;
+    --on-accent: #ffffff;
+  }
+
+  body {
+    background: #fff !important;
+    color: #101214 !important;
+    font-size: 9.2pt;
+    line-height: 1.4;
+  }
+
+  .grain,
+  body::before,
+  .site-header,
+  .progress,
+  .marquee,
+  .seal,
+  .hero::after,
+  .hero__actions,
+  .btn,
+  .icon-btn,
+  .skip-link,
+  .toast,
+  .project__note,
+  .copy-btn,
+  .brand,
+  .footer__note,
+  .footer__top { display: none !important; }
+
+  .wrap { max-width: none; padding-inline: 0; }
+
+  /* --- Portada compacta --- */
+  .hero { padding: 0 0 5mm; }
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr) 62mm;
+    gap: 8mm;
+    align-items: start;
+  }
+  .eyebrow { font-size: 6.6pt; margin-bottom: 2mm; color: #4a4f57 !important; }
+  .hero__name {
+    font-size: 23pt;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    margin-bottom: 3mm;
+  }
+  .hero__name-first,
+  .hero__name-second,
+  .hero__name-third {
+    color: #101214 !important;
+    -webkit-text-stroke: 0;
+    animation: none !important;
+  }
+  .hero__role { font-size: 11pt; margin-bottom: 2mm; color: #23262b !important; }
+  .hero__role em { color: #23262b !important; }
+  .hero__lead { font-size: 8.6pt; max-width: none; color: #3a4048 !important; }
+  .hero__facts {
+    margin-top: 3mm;
+    padding-top: 2mm;
+    gap: 1mm 5mm;
+    border-top: 1px solid #d5d0c2;
+  }
+  .hero__facts li { font-size: 7.2pt; color: #3a4048 !important; }
+  .hero__facts span { font-size: 5.6pt; color: #6b7078 !important; }
+
+  .id-card {
+    padding: 3mm;
+    border: 1px solid #d5d0c2;
+    border-radius: 2.5mm;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+  .id-card::before { display: none; }
+  .id-card__label { font-size: 5.8pt; margin-bottom: 2mm; color: #6b7078 !important; }
+  .id-card__list > div { padding-block: 1.2mm; border-top-color: #e0dbcd; }
+  .id-card dt { font-size: 5.4pt; color: #6b7078 !important; }
+  .id-card dd { font-size: 7.2pt; color: #101214 !important; }
+
+  /* --- Secciones --- */
+  .section { padding: 5mm 0 0; }
+  .section--alt { background: #fff; border: 0; }
+  .section__head {
+    grid-template-columns: 8mm minmax(0, 1fr);
+    gap: 3mm;
+    margin-bottom: 3.5mm;
+    padding-bottom: 2mm;
+    border-bottom: 1px solid #cfcabd;
+  }
+  .section__head::after { display: none; }
+  .section__num { font-size: 6.2pt; padding-top: 1mm; color: #6b7078 !important; }
+  .section__kicker { font-size: 5.8pt; margin-bottom: 1mm; color: #4a4f57 !important; }
+  .section__title { font-size: 14pt; max-width: none; }
+  .section__sub { font-size: 7.6pt; margin-top: 1.5mm; max-width: none; }
+
+  /* --- Perfil --- */
+  .profile { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 7mm; }
+  .profile__statement { font-size: 9.4pt; line-height: 1.45; color: #23262b !important; }
+  .profile__statement strong { color: #101214 !important; background: none; box-shadow: none; }
+  .profile__cards { gap: 1.8mm; }
+  .mini-card {
+    padding: 2.2mm 2.6mm;
+    border-color: #d5d0c2;
+    background: #fff;
+    break-inside: avoid;
+  }
+  .mini-card__num { font-size: 5.4pt; top: 2.2mm; right: 2.6mm; }
+  .mini-card h3 { font-size: 8.4pt; margin-bottom: 0.8mm; }
+  .mini-card p { font-size: 7.2pt; color: #3a4048 !important; }
+
+  /* --- Proyecto --- */
+  .project { grid-template-columns: 66mm minmax(0, 1fr); gap: 7mm; }
+  .project__aside { position: static; }
+  .project__status { display: none; }
+  .project__title { font-size: 12.5pt; margin-bottom: 1.5mm; }
+  .project__role { font-size: 8pt; margin-bottom: 2.5mm; color: #3a4048 !important; }
+  .project__meta { margin-bottom: 2.5mm; border-top-color: #cfcabd; }
+  .project__meta > div { padding-block: 1mm; }
+  .project__meta dt { font-size: 5.4pt; }
+  .project__meta dd { font-size: 7.2pt; }
+  .tags li { font-size: 6pt; padding: 0.4mm 1.5mm; background: #fff; border-color: #d5d0c2; }
+  .brief { margin-bottom: 3mm; border-radius: 2mm; border-color: #d5d0c2; }
+  .brief__row {
+    padding: 2.2mm 2.6mm;
+    grid-template-columns: 19mm minmax(0, 1fr);
+    gap: 2.5mm;
+    break-inside: avoid;
+  }
+  .brief__row h4 { font-size: 5.8pt; padding-top: 0.7mm; color: #4a4f57 !important; }
+  .brief__row p { font-size: 7.4pt; line-height: 1.45; color: #23262b !important; }
+  .steps { gap: 1.8mm; }
+  .step { padding: 2.2mm; border-color: #d5d0c2; break-inside: avoid; }
+  .step__num { font-size: 5.4pt; margin-bottom: 1mm; }
+  .step h4 { font-size: 7.6pt; margin-bottom: 0.8mm; }
+  .step p { font-size: 6.8pt; color: #4a4f57 !important; }
+
+  /* --- Habilidades --- */
+  .skills { break-inside: avoid; border-color: #d5d0c2; }
+  .skill-group { padding: 2.6mm 2.4mm; break-inside: avoid; background: #fff; }
+  .skill-group h3 { font-size: 8pt; margin-bottom: 2mm; padding-bottom: 1.5mm; }
+  .skill-group h3 span { font-size: 5.4pt; }
+  .soft { margin-top: 2.5mm; padding-top: 2mm; gap: 1.5mm 4mm; }
+  .soft__title { font-size: 5.8pt; }
+  .soft__list li { font-size: 7.2pt; }
+
+  /* --- Formación --- */
+  .education { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 7mm; }
+  .timeline { padding-left: 5mm; gap: 3.5mm; }
+  .timeline::before { left: 1.2mm; background: #cfcabd; }
+  .timeline__item { break-inside: avoid; }
+  .timeline__item::before { left: -5mm; top: 1.2mm; background: #fff; border-color: #101214; }
+  .timeline__date { font-size: 5.6pt; margin-bottom: 0.8mm; }
+  .timeline h3 { font-size: 9.4pt; }
+  .timeline__place { font-size: 7.2pt; margin-bottom: 1mm; color: #3a4048 !important; }
+  .timeline__detail { font-size: 7.4pt; }
+
+  .goal-card {
+    background: #f6f5f0 !important;
+    color: #101214 !important;
+    padding: 3mm 3.2mm;
+    border: 1px solid #ddd8ca;
+    break-inside: avoid;
+  }
+  .goal-card::after { display: none; }
+  .goal-card__label { color: #4a4f57 !important; font-size: 5.6pt; margin-bottom: 1.5mm; }
+  .goal-card__text { font-size: 8.6pt; color: #101214 !important; max-width: none; }
+  .goal-card__foot {
+    margin-top: 2.5mm;
+    padding-top: 2mm;
+    font-size: 6.8pt;
+    color: #4a4f57 !important;
+    border-top-color: #ddd8ca;
+  }
+
+  /* --- Contacto --- */
+  .contact { padding-top: 5mm; border-top: 1px solid #cfcabd; break-inside: avoid; }
+  .contact__grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 7mm; }
+  .contact__lead { font-size: 8.8pt; margin-bottom: 2.5mm; max-width: none; }
+  .mailbox__link { font-size: 13pt; }
+  .mailbox__link::after { background: #101214; }
+  .mailbox__link svg { stroke: #101214; }
+  .contact__list { border-top-color: #cfcabd; }
+  .contact__list > div { padding-block: 1.2mm; }
+  .contact__list dt { font-size: 5.4pt; margin-bottom: 0.3mm; }
+  .contact__list dd { font-size: 7.2pt; }
+
+  .site-footer {
+    display: block !important;
+    margin-top: 4mm;
+    padding: 2mm 0 0;
+    border-top: 1px solid #e0dbcd;
+    background: #fff;
+  }
+  .footer__inner { font-size: 6.6pt; color: #6b7078 !important; }
+
+  a { color: #101214; text-decoration: none; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; }

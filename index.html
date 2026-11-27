@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergio Basurto Schietekat — CV | Administración de Tecnologías de la Información</title>
+<meta name="description" content="Currículum de Sergio Basurto Schietekat, estudiante de Administración de Tecnologías de la Información en UNITEC (7.º cuatrimestre). Análisis de requerimientos, soluciones tecnológicas y documentación.">
+<meta name="author" content="Sergio Basurto Schietekat">
+<meta name="theme-color" content="#08090B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sergio Basurto Schietekat — CV">
+<meta property="og:description" content="Administración de Tecnologías de la Información · UNITEC · Análisis y propuesta de soluciones tecnológicas.">
+<meta property="og:locale" content="es_MX">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23C9FF3D'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='%2308090B'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,500;12..96,700;12..96,800&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>
+  (function () {
+    document.documentElement.classList.add('js');
+    try {
+      var saved = localStorage.getItem('cv-theme');
+      var system = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', saved || system);
+    } catch (e) {}
+    /* Red de seguridad: si scripts.js no carga, nada queda oculto. */
+    window.setTimeout(function () {
+      if (!window.__cvReady) document.documentElement.classList.remove('js');
+    }, 1500);
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#perfil">Saltar al contenido</a>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header__inner">
+    <a class="brand" href="#inicio" aria-label="Sergio Basurto — inicio">
+      <span class="brand__mark" aria-hidden="true">SB</span>
+      <span class="brand__text">
+        <b>Sergio Basurto</b>
+        <i>CV · TI</i>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Secciones del currículum">
+      <ul>
+        <li><a href="#perfil"><span>01</span>Perfil</a></li>
+        <li><a href="#experiencia"><span>02</span>Experiencia</a></li>
+        <li><a href="#habilidades"><span>03</span>Habilidades</a></li>
+        <li><a href="#formacion"><span>04</span>Formación</a></li>
+        <li><a href="#contacto"><span>05</span>Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="header__actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-pressed="true" aria-label="Cambiar a tema claro">
+        <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+        </svg>
+        <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+        </svg>
+      </button>
+      <button class="btn btn--solid btn--sm" id="printBtn" type="button">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path></svg>
+        Descargar PDF
+      </button>
+    </div>
+  </div>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+</header>
+
+<main id="inicio">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <div class="hero__main">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Currículum · 2026</p>
+
+        <h1 class="hero__name">
+          <span class="hero__name-first">Sergio</span>
+          <span class="hero__name-second">Basurto</span>
+          <span class="hero__name-third">Schietekat</span>
+        </h1>
+
+        <p class="hero__role">Administración de <em>Tecnologías de la Información</em></p>
+
+        <p class="hero__lead">
+          Analizo procesos y propongo soluciones tecnológicas para problemas reales de operación.
+          Cursando el 7.º cuatrimestre en UNITEC, con enfoque en requerimientos, datos y documentación.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="mailto:schietekat7@outlook.com">
+            Escríbeme
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+          <a class="btn btn--ghost" href="#experiencia">Ver proyectos</a>
+        </div>
+
+        <ul class="hero__facts" aria-label="Datos rápidos">
+          <li><span>Base</span>Atizapán de Zaragoza, MX</li>
+          <li><span>Estatus</span>Prácticas / primer empleo</li>
+          <li><span>Idiomas</span>Español · Inglés</li>
+        </ul>
+      </div>
+
+      <aside class="hero__side">
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 200 200" focusable="false">
+            <defs>
+              <path id="sealPath" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"></path>
+            </defs>
+            <text><textPath href="#sealPath" startOffset="0">ANÁLISIS · SOLUCIONES DE TI · UNITEC · 2026 ·</textPath></text>
+          </svg>
+          <span class="seal__core">CV</span>
+        </div>
+
+        <div class="id-card">
+          <p class="id-card__label">Ficha rápida</p>
+          <dl class="id-card__list">
+            <div>
+              <dt>Formación</dt>
+              <dd>UNITEC · 7.º cuatrimestre</dd>
+            </div>
+            <div>
+              <dt>Enfoque</dt>
+              <dd>Procesos, datos y sistemas</dd>
+            </div>
+            <div>
+              <dt>Proyecto actual</dt>
+              <dd>Sistema de gestión clínica</dd>
+            </div>
+            <div>
+              <dt>Correo</dt>
+              <dd><a href="mailto:schietekat7@outlook.com">schietekat7@outlook.com</a></dd>
+            </div>
+          </dl>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Análisis de requerimientos</span><span class="sep">/</span>
+      <span>Soluciones de TI</span><span class="sep">/</span>
+      <span>Modelado de procesos</span><span class="sep">/</span>
+      <span>Bases de datos</span><span class="sep">/</span>
+      <span>Documentación técnica</span><span class="sep">/</span>
+      <span>Análisis de requerimientos</span><span class="sep">/</span>
+      <span>Soluciones de TI</span><span class="sep">/</span>
+      <span>Modelado de procesos</span><span class="sep">/</span>
+      <span>Bases de datos</span><span class="sep">/</span>
+      <span>Documentación técnica</span><span class="sep">/</span>
+    </div>
+  </div>
+
+  <!-- ============ PERFIL ============ -->
+  <section class="section" id="perfil" aria-labelledby="perfil-title">
+    <div class="wrap">
+      <header class="section__head" data-reveal>
+        <p class="section__num">01</p>
+        <div>
+          <p class="section__kicker">Perfil</p>
+          <h2 class="section__title" id="perfil-title">Pienso el problema antes de tocar la tecnología.</h2>
+        </div>
+      </header>
+
+      <div class="profile">
+        <p class="profile__statement" data-reveal>
+          Estudio <strong>Administración de Tecnologías de la Información</strong> y me interesa el paso previo a
+          cualquier sistema: entender cómo trabaja la gente, dónde se rompe el flujo y qué solución lo resuelve
+          sin complicar la operación.
+        </p>
+
+        <div class="profile__cards">
+          <article class="mini-card" data-reveal>
+            <span class="mini-card__num">01</span>
+            <h3>Diagnóstico</h3>
+            <p>Mapeo del proceso actual para ubicar fricciones, duplicidades y datos que nadie puede consultar.</p>
+          </article>
+          <article class="mini-card" data-reveal>
+            <span class="mini-card__num">02</span>
+            <h3>Propuesta</h3>
+            <p>Definición de la solución: alcance, requerimientos funcionales y tecnología adecuada al contexto.</p>
+          </article>
+          <article class="mini-card" data-reveal>
+            <span class="mini-card__num">03</span>
+            <h3>Documentación</h3>
+            <p>Entrega clara y estructurada para que la solución se pueda evaluar, aprobar e implementar.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCIA / PROYECTOS ============ -->
+  <section class="section section--alt" id="experiencia" aria-labelledby="experiencia-title">
+    <div class="wrap">
+      <header class="section__head" data-reveal>
+        <p class="section__num">02</p>
+        <div>
+          <p class="section__kicker">Experiencia</p>
+          <h2 class="section__title" id="experiencia-title">Proyectos académicos</h2>
+          <p class="section__sub">
+            Aún sin experiencia laboral formal: estos proyectos son mi portafolio actual y la evidencia
+            de cómo trabajo.
+          </p>
+        </div>
+      </header>
+
+      <article class="project" data-reveal>
+        <div class="project__aside">
+          <p class="project__status"><span class="dot" aria-hidden="true"></span> Proyecto destacado</p>
+          <h3 class="project__title">Sistema de Gestión de una Clínica</h3>
+          <p class="project__role">Análisis y propuesta de solución tecnológica</p>
+
+          <dl class="project__meta">
+            <div><dt>Tipo</dt><dd>Académico</dd></div>
+            <div><dt>Institución</dt><dd>UNITEC</dd></div>
+            <div><dt>Año</dt><dd>2026</dd></div>
+            <div><dt>Entregable</dt><dd>Propuesta funcional</dd></div>
+          </dl>
+
+          <ul class="tags" aria-label="Temas del proyecto">
+            <li>Análisis de requerimientos</li>
+            <li>Procesos</li>
+            <li>Soluciones de TI</li>
+            <li>Documentación</li>
+          </ul>
+        </div>
+
+        <div class="project__body">
+          <div class="brief">
+            <div class="brief__row">
+              <h4>El problema</h4>
+              <p>
+                La operación de una clínica dependía de registros dispersos: información de pacientes repartida
+                entre papel, hojas de cálculo y mensajes. El seguimiento era lento y consultar un historial
+                implicaba buscar en varios lugares.
+              </p>
+            </div>
+            <div class="brief__row">
+              <h4>El enfoque</h4>
+              <p>
+                Análisis del flujo real de atención para identificar dónde se pierde tiempo, levantamiento de
+                requerimientos por tipo de usuario y evaluación de soluciones tecnológicas que centralicen
+                pacientes, citas y expedientes.
+              </p>
+            </div>
+            <div class="brief__row">
+              <h4>El resultado</h4>
+              <p>
+                Propuesta funcional del sistema con alcance definido, entregada como proyecto de cuatrimestre
+                y lista para una siguiente fase de implementación.
+              </p>
+            </div>
+          </div>
+
+          <ol class="steps" aria-label="Etapas del proyecto">
+            <li class="step">
+              <span class="step__num">01</span>
+              <h4>Diagnóstico de procesos</h4>
+              <p>Flujo de atención actual y puntos de fricción documentados.</p>
+            </li>
+            <li class="step">
+              <span class="step__num">02</span>
+              <h4>Análisis de requerimientos</h4>
+              <p>Necesidades funcionales ordenadas por rol y prioridad.</p>
+            </li>
+            <li class="step">
+              <span class="step__num">03</span>
+              <h4>Propuesta de solución</h4>
+              <p>Definición del sistema, su alcance y la tecnología sugerida.</p>
+            </li>
+          </ol>
+
+          <p class="project__note">
+            <span aria-hidden="true">→</span> Siguiente paso natural: modelo de datos y prototipo de interfaz.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ HABILIDADES ============ -->
+  <section class="section" id="habilidades" aria-labelledby="habilidades-title">
+    <div class="wrap">
+      <header class="section__head" data-reveal>
+        <p class="section__num">03</p>
+        <div>
+          <p class="section__kicker">Habilidades</p>
+          <h2 class="section__title" id="habilidades-title">Herramientas y criterio.</h2>
+        </div>
+      </header>
+
+      <div class="skills">
+        <article class="skill-group" data-reveal>
+          <h3><span aria-hidden="true">A</span> Análisis y procesos</h3>
+          <ul class="tags">
+            <li>Levantamiento de requerimientos</li>
+            <li>Modelado de procesos</li>
+            <li>Casos de uso</li>
+            <li>Documentación funcional</li>
+          </ul>
+        </article>
+
+        <article class="skill-group" data-reveal>
+          <h3><span aria-hidden="true">B</span> Datos</h3>
+          <ul class="tags">
+            <li>SQL</li>
+            <li>Modelo relacional</li>
+            <li>Excel avanzado</li>
+            <li>Visualización de datos</li>
+          </ul>
+        </article>
+
+        <article class="skill-group" data-reveal>
+          <h3><span aria-hidden="true">C</span> Infraestructura</h3>
+          <ul class="tags">
+            <li>Windows / Windows Server</li>
+            <li>Redes TCP/IP</li>
+            <li>Virtualización</li>
+            <li>Soporte y mantenimiento</li>
+          </ul>
+        </article>
+
+        <article class="skill-group" data-reveal>
+          <h3><span aria-hidden="true">D</span> Herramientas</h3>
+          <ul class="tags">
+            <li>Microsoft 365</li>
+            <li>Git</li>
+            <li>HTML · CSS · JavaScript</li>
+            <li>Figma</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="soft" data-reveal>
+        <h3 class="soft__title">Habilidades blandas</h3>
+        <ul class="soft__list">
+          <li>Pensamiento analítico</li>
+          <li>Comunicación técnica</li>
+          <li>Organización</li>
+          <li>Trabajo en equipo</li>
+          <li>Aprendizaje continuo</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FORMACIÓN ============ -->
+  <section class="section section--alt" id="formacion" aria-labelledby="formacion-title">
+    <div class="wrap">
+      <header class="section__head" data-reveal>
+        <p class="section__num">04</p>
+        <div>
+          <p class="section__kicker">Formación</p>
+          <h2 class="section__title" id="formacion-title">Dónde estoy aprendiendo.</h2>
+        </div>
+      </header>
+
+      <div class="education">
+        <ol class="timeline">
+          <li class="timeline__item" data-reveal>
+            <p class="timeline__date">Actualidad · 7.º cuatrimestre</p>
+            <h3>Administración de Tecnologías de la Información</h3>
+            <p class="timeline__place">UNITEC · Universidad Tecnológica de México</p>
+            <p class="timeline__detail">
+              7.º cuatrimestre en curso. Formación en administración de sistemas, redes, bases de datos
+              y análisis de soluciones tecnológicas.
+            </p>
+          </li>
+          <li class="timeline__item" data-reveal>
+            <p class="timeline__date">En paralelo</p>
+            <h3>Práctica autodidacta</h3>
+            <p class="timeline__place">Proyectos personales y de curso</p>
+            <p class="timeline__detail">
+              Ejercicios de modelado de datos, documentación de sistemas y desarrollo web básico
+              para reforzar lo visto en clase.
+            </p>
+          </li>
+        </ol>
+
+        <aside class="goal-card" data-reveal>
+          <p class="goal-card__label">Objetivo</p>
+          <p class="goal-card__text">
+            Integrarme a un equipo de TI donde pueda aplicar análisis de requerimientos y administración
+            de sistemas en problemas reales, aprendiendo de gente con más recorrido.
+          </p>
+          <p class="goal-card__foot">Disponible para prácticas profesionales y primer empleo.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO ============ -->
+  <section class="section contact" id="contacto" aria-labelledby="contacto-title">
+    <div class="wrap">
+      <header class="section__head" data-reveal>
+        <p class="section__num">05</p>
+        <div>
+          <p class="section__kicker">Contacto</p>
+          <h2 class="section__title" id="contacto-title">Hablemos.</h2>
+        </div>
+      </header>
+
+      <div class="contact__grid">
+        <div class="contact__main" data-reveal>
+          <p class="contact__lead">
+            ¿Tienes un proyecto, una vacante de prácticas o una duda sobre mi trabajo?
+            Escríbeme y te respondo.
+          </p>
+
+          <div class="mailbox">
+            <a class="mailbox__link" href="mailto:schietekat7@outlook.com">
+              <span class="mailbox__text">schietekat7@outlook.com</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"></path></svg>
+            </a>
+            <button class="copy-btn" id="copyEmail" type="button" data-email="schietekat7@outlook.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg>
+              <span>Copiar</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="contact__side" data-reveal>
+          <dl class="contact__list">
+            <div><dt>Ubicación</dt><dd>Atizapán de Zaragoza,<br>Estado de México</dd></div>
+            <div><dt>Disponibilidad</dt><dd>Prácticas profesionales · primer empleo</dd></div>
+            <div><dt>Modalidad</dt><dd>Presencial en CDMX / Edomex · híbrido</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer__inner">
+    <p>© <span id="year">2026</span> Sergio Basurto Schietekat</p>
+    <p class="footer__note">Diseñado y construido a mano con HTML, CSS y JavaScript.</p>
+    <a class="footer__top" href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/scripts.js" defer></script>
+</body>
+</html>
