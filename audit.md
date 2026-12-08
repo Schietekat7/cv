@@ -1,5 +1,6 @@
 ## sesion 11 . css/generated.css
 ## Falla 1 
+Principio: Jerarquía    
 Línea: css/generated.css · línea [número de línea de main p, main li]
 
 Qué falla: El interlineado (line-height: 1.1) deja los párrafos y listas muy pegados entre sí.
