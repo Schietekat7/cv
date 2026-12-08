@@ -1,6 +1,6 @@
 ## sesion 11 . css/generated.css
 ## Falla 1 
-Principio: Jerarquía    
+**Principio:** Jerarquía    
 Línea: css/generated.css · línea [número de línea de main p, main li]
 
 Qué falla: El interlineado (line-height: 1.1) deja los párrafos y listas muy pegados entre sí.
@@ -10,7 +10,7 @@ Por qué: Rompe la jerarquía visual y dificulta leer el contenido del CV frente
 Cómo la corregí: Cambié line-height a 1.5 y comprobé visualmente en el navegador que los bloques tuvieran mayor separación.
 
 ## Falla 2
-Principio: Tipografía
+**Principio:** Tipografía
 
 Línea: css/generated.css
 Qué falla: Falta definir font-family en body (y/o encabezados), por lo que usa la fuente base del navegador.
@@ -20,7 +20,7 @@ Por qué: Rompe la coherencia tipográfica y debilita el contraste entre título
 Cómo la corregí: Agregué una pila tipográfica clara en body (y/o main h2) y verifiqué la renderización en la pestaña Estilos.
 
 ## Falla 3
-Principio: Espacio
+**Principio:** Espacio
 
 Línea: css/generated.css
 
@@ -31,7 +31,7 @@ Por qué: Rompe la proporción de la escala de espaciado y separa demasiado el e
 Cómo la corregí: Pedí a opencode ajustarlo a un valor de la escala (por ejemplo 24px o 32px) y revisé el margen calculado en Estilos.
 
 ## Falla 4
-Principio: Color
+**Principio:** Color
 
 Línea: css/generated.css
 
